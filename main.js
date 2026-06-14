@@ -1,0 +1,2 @@
+import './style.css';
+const opts=['Yes!','No.','Maybe','Definitely','Never','Ask again later']; document.getElementById('btn').onclick=(e)=>{if(e.target.disabled)return;e.target.disabled=true;let c=0;const int=setInterval(()=>{document.getElementById('res').innerText=opts[Math.floor(Math.random()*opts.length)];c++;if(c>20){clearInterval(int);e.target.disabled=false;}},50);}
